@@ -12,7 +12,7 @@ A strong 4 KB Python checkers engine for the make.fun tiny-checkers-01-run-20261
 - Transposition table (Zobrist), capture-first move ordering, iterative deepening
 - Fixed node budget per move (deterministic, no clock): 20,000 nodes, 40,000 in endgames, throttled late in a trial so a full 24-game trial stays well under the 360 s thinking budget
 - Evaluation: material (man 100, king 300) + advancement + centre + back-rank guard + king centralisation
-- The engine is packed with LZMA + base85 into `main.py` (3,327 bytes) so it fits the 4 KB cap. It uses only the Python 3 standard library.
+- The engine is packed with LZMA + base85 into `main.py` (3,388 bytes) so it fits the 4 KB cap. It uses only the Python 3 standard library.
 - Speaks the make.fun env protocol (`/game`, `/move`, `/resign`); moves as the squares the piece stands on in turn (`c3d4`, `a3c5e7`). English draughts rules as OpenSpiel plays them: captures mandatory, multi-jumps, crowning ends the move, men move and capture forward only.
 
 ## Run it
